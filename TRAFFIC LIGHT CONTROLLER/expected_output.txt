@@ -1,0 +1,13 @@
+Time    Light
+--------------
+0       001   (Green)
+10      010   (Yellow)
+20      100   (Red)
+30      001   (Green)
+40      010   (Yellow)
+50      100   (Red)
+60      001   (Green)
+70      010   (Yellow)
+80      100   (Red)
+
+Simulation Completed Successfully
